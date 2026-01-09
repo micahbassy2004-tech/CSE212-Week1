@@ -1,0 +1,14 @@
+C:\Users\Dell\Documents\CSE212-Assignments\Week1Test\bin\Debug\net9.0\Week1Test.exe
+C:\Users\Dell\Documents\CSE212-Assignments\Week1Test\bin\Debug\net9.0\Week1Test.deps.json
+C:\Users\Dell\Documents\CSE212-Assignments\Week1Test\bin\Debug\net9.0\Week1Test.runtimeconfig.json
+C:\Users\Dell\Documents\CSE212-Assignments\Week1Test\bin\Debug\net9.0\Week1Test.dll
+C:\Users\Dell\Documents\CSE212-Assignments\Week1Test\bin\Debug\net9.0\Week1Test.pdb
+C:\Users\Dell\Documents\CSE212-Assignments\Week1Test\obj\Debug\net9.0\Week1Test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Documents\CSE212-Assignments\Week1Test\obj\Debug\net9.0\Week1Test.AssemblyInfoInputs.cache
+C:\Users\Dell\Documents\CSE212-Assignments\Week1Test\obj\Debug\net9.0\Week1Test.AssemblyInfo.cs
+C:\Users\Dell\Documents\CSE212-Assignments\Week1Test\obj\Debug\net9.0\Week1Test.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Documents\CSE212-Assignments\Week1Test\obj\Debug\net9.0\Week1Test.dll
+C:\Users\Dell\Documents\CSE212-Assignments\Week1Test\obj\Debug\net9.0\refint\Week1Test.dll
+C:\Users\Dell\Documents\CSE212-Assignments\Week1Test\obj\Debug\net9.0\Week1Test.pdb
+C:\Users\Dell\Documents\CSE212-Assignments\Week1Test\obj\Debug\net9.0\Week1Test.genruntimeconfig.cache
+C:\Users\Dell\Documents\CSE212-Assignments\Week1Test\obj\Debug\net9.0\ref\Week1Test.dll
